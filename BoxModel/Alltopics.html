@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sneaker Store</title>
+
+    <style>
+        :root {
+            --primary-color: #222222;
+            --secondary-color: #e67e22;
+            --background-color: #f2f2f2;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--background-color);
+            margin: 0;
+        }
+
+        .navbar {
+            display: block;
+            background-color: var(--primary-color);
+            padding: 15px 30px;
+        }
+
+        #logo {
+            display: inline-block;
+            color: white;
+            margin: 0;
+            padding: 10px;
+        }
+
+        .nav-links {
+            display: inline-block;
+            margin-left: 40px;
+        }
+
+        .nav-links a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            margin: 5px;
+        }
+
+        .nav-links a:hover {
+            background-color: var(--secondary-color);
+        }
+
+        .hero {
+            display: block;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            min-height: 60vh;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--secondary-color);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+        }
+
+        button {
+            background-color: var(--secondary-color);
+            color: white;
+            border: 2px solid var(--secondary-color);
+            padding: 12px 25px;
+            margin-top: 20px;
+        }
+
+        .products {
+            width: 90%;
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        .products h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+        }
+
+        .product-card {
+            display: inline-block;
+            width: 28%;
+            background-color: white;
+            border: 2px solid var(--primary-color);
+            padding: 20px;
+            margin: 15px;
+            text-align: center;
+        }
+
+        .product-image {
+            display: block;
+            background-color: #dddddd;
+            height: 150px;
+            padding: 20px;
+            border: 1px solid #999999;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .product-card p {
+            color: #555555;
+        }
+
+        .product-card h4 {
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2 id="logo">SOLESPACE</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Collection</a>
+            <a href="#">About</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <p>NEW COLLECTION 2026</p>
+        <h1>Step Into Your Style</h1>
+        <p>Discover sneakers designed for everyday comfort.</p>
+        <button>Explore Collection</button>
+    </section>
+
+    <section class="products">
+
+        <h2>Featured Sneakers</h2>
+
+        <div class="product-card">
+            <div class="product-image">Image 1</div>
+            <h3>Air Runner</h3>
+            <p>Lightweight everyday sneakers.</p>
+            <h4>₹3,499</h4>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">Image 2</div>
+            <h3>Street Classic</h3>
+            <p>Designed for everyday streetwear.</p>
+            <h4>₹4,299</h4>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">Image 3</div>
+            <h3>Urban Flex</h3>
+            <p>Comfortable sneakers for daily use.</p>
+            <h4>₹2,999</h4>
+        </div>
+
+    </section>
+
+</body>
+</html>

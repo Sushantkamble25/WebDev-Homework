@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Variables</title>
+
+    <style>
+        :root {
+            --primary-color: blue;
+            --secondary-color: orange;
+            --background-color: #eeeeee;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--background-color);
+            margin: 20px;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+        }
+
+        .products {
+            margin-top: 20px;
+        }
+
+        .product-card {
+            background-color: white;
+            border: 2px solid var(--primary-color);
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .product-card h2 {
+            color: var(--primary-color);
+        }
+
+        button {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>StyleHub</h1>
+        <p>Your everyday style destination.</p>
+    </header>
+
+    <section class="products">
+
+        <div class="product-card">
+            <h2>Classic Sneakers</h2>
+            <p>Comfort meets everyday style.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="product-card">
+            <h2>Urban Backpack</h2>
+            <p>Designed for your daily adventures.</p>
+            <button>Explore</button>
+        </div>
+
+    </section>
+
+</body>
+</html>

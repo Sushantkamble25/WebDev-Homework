@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile Cards</title>
+
+    <style>
+        /* 1. Element selector: whole page */
+        body {
+            background-color: #f0f4f8;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        /* 2. Class selector: all profile cards */
+        .profile-card {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 300px;
+            border: 2px solid #dddddd;
+            border-radius: 10px;
+        }
+
+        /* 3. Class selector: profile names */
+        .profile-name {
+            color: #1565c0;
+        }
+
+        #featured {
+            border: 3px solid orange;
+            background-color: #fff3e0;
+        }
+
+        p {
+            color: #4caf50;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Team</h1>
+
+    <div class="profile-card">
+        <h2 class="profile-name">Aarav Sharma</h2>
+        <p>Frontend Developer</p>
+    </div>
+
+    <div class="profile-card" id="featured">
+        <h2 class="profile-name">Riya Verma</h2>
+        <p>Backend Developer</p>
+    </div>
+
+    <div class="profile-card">
+        <h2 class="profile-name">Kabir Singh</h2>
+        <p>UI Designer</p>
+    </div>
+
+</body>
+</html>
