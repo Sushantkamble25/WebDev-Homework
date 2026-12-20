@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .product-card {
+            width: 220px;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid #dddddd;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        /* First product card */
+        .product-card:first-child {
+            background-color: #e3f2fd;
+            border: 2px solid #1565c0;
+        }
+
+        /* Every second product card */
+        .product-card:nth-child(even) {
+            border: 2px solid #4caf50;
+        }
+
+        /* Hover effect on product card */
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Button styling */
+        button {
+            padding: 10px 20px;
+            background-color: #1565c0;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Button hover effect */
+        button:hover {
+            background-color: #0d47a1;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <h2>Wireless Headphones</h2>
+            <p>Price: ₹2,499</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <h2>Smart Watch</h2>
+            <p>Price: ₹3,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <h2>Bluetooth Speaker</h2>
+            <p>Price: ₹1,499</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <h2>Gaming Mouse</h2>
+            <p>Price: ₹899</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <h2>Keyboard</h2>
+            <p>Price: ₹1,299</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="product-card">
+            <h2>Monitor</h2>
+            <p>Price: ₹12,999</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
