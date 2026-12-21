@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Header Layouts</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            display: flex;
+            background-color: #1e293b;
+            padding: 20px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .header1 {
+            justify-content: space-between;
+        }
+
+        .header2 {
+            justify-content: space-around;
+        }
+
+        .header3 {
+            justify-content: space-evenly;
+        }
+
+        .item {
+            background-color: #2563eb;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Space Between</h2>
+    <div class="header header1">
+        <div class="item">Home</div>
+        <div class="item">About</div>
+        <div class="item">Contact</div>
+    </div>
+
+    <h2>Space Around</h2>
+    <div class="header header2">
+        <div class="item">Home</div>
+        <div class="item">About</div>
+        <div class="item">Contact</div>
+    </div>
+
+    <h2>Space Evenly</h2>
+    <div class="header header3">
+        <div class="item">Home</div>
+        <div class="item">About</div>
+        <div class="item">Contact</div>
+    </div>
+
+</body>
+</html>
