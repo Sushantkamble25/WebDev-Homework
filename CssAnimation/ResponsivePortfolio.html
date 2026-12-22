@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1e293b;
+            color: white;
+            padding: 20px 40px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: 0.5s;
+        }
+
+        .nav-links a:hover {
+            color: #38bdf8;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 80px 30px;
+            background-color: #dbeafe;
+        }
+
+        .intro h1 {
+            font-size: clamp(30px, 5vw, 50px);
+            color: #1e293b;
+        }
+
+        .intro h1::after {
+            content: " ✨";
+        }
+
+        .intro p {
+            font-size: 18px;
+        }
+
+        .intro button {
+            padding: 12px 25px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .skills {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .skill-list {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .skill-list span {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+        }
+
+        .projects {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            width: 250px;
+            padding: 25px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px #cbd5e1;
+            transition: 0.5s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            background-color: #dbeafe;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .intro {
+                padding: 50px 20px;
+            }
+
+            .project-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>MyPortfolio</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Projects</a>
+        </div>
+    </nav>
+
+    <section class="intro">
+        <h1>Hello, I'm Alex</h1>
+        <p>I'm a frontend developer who enjoys building websites.</p>
+        <button>View My Work</button>
+    </section>
+
+    <section class="skills">
+        <h2>My Skills</h2>
+
+        <div class="skill-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+        </div>
+    </section>
+
+    <section class="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Weather App</h3>
+                <p>A website that displays weather information.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Task Manager</h3>
+                <p>A simple interface for managing daily tasks.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Online Store</h3>
+                <p>A website for displaying products.</p>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>

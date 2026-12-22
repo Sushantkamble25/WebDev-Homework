@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feature Cards</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            padding: 40px;
+        }
+
+        .features {
+            text-align: center;
+        }
+
+        .feature-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .feature-card {
+            width: 220px;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px #cbd5e1;
+            transition: 0.5s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card:hover {
+            background-color: #2563eb;
+            color: white;
+            transform: translateY(-10px);
+        }
+
+        .feature-card::before {
+            content: "";
+            width: 50px;
+            height: 50px;
+            background-color: #38bdf8;
+            border-radius: 50%;
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            animation: move 3s infinite;
+        }
+
+        @keyframes move {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="features">
+
+        <h1>Our Features</h1>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h2>Fast Performance</h2>
+                <p>Experience quick and smooth performance.</p>
+            </div>
+
+            <div class="feature-card">
+                <h2>Secure Platform</h2>
+                <p>Your information stays protected.</p>
+            </div>
+
+            <div class="feature-card">
+                <h2>Easy Integration</h2>
+                <p>Connect with your favorite tools.</p>
+            </div>
+
+            <div class="feature-card">
+                <h2>24/7 Support</h2>
+                <p>Get assistance whenever you need it.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
